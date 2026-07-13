@@ -11,5 +11,11 @@ FlyRank Backend AI Internship Assignment: Build your first API endpoint: Build t
 
 ### How to call the API:
  - browser [http://localhost:3000/api/hello](http://localhost:3000/api/hello)
- - for curl, open terminal in project root and run `curl http://localhost:3000/api/hello`
+ - for curl, open terminal in project root and run `curl http://localhost:3000/api/hello` for linux, and `curl.exe http://localhost:3000/api/hello` for windows
  - for status just replace `hello` with `status`
+
+## Screenshots:
+
+<img width="379" height="112" alt="image" src="https://github.com/user-attachments/assets/16bda2cc-4d90-4262-935d-c8b5236ee78c" />
+
+<img width="1047" height="98" alt="image" src="https://github.com/user-attachments/assets/09971e59-1e52-4162-a391-8dc6463e43ac" />
