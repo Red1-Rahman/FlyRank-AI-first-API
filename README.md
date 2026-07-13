@@ -4,3 +4,7 @@ FlyRank Backend AI Internship Assignment: Build your first API endpoint: Build t
 ### Install the requireents before starting:
  - Python, pip
  - `pip install -r requirements.txt` in terminal
+
+### To run the server:
+ - open terminal in project root
+ - run `uvicorn server:app --port 3000 --reload`
