@@ -10,6 +10,6 @@ FlyRank Backend AI Internship Assignment: Build your first API endpoint: Build t
  - run `uvicorn server:app --port 3000 --reload`
 
 ### How to call the API:
- - browswer [http://localhost:3000/api/hello](http://localhost:3000/api/hello)
+ - browser [http://localhost:3000/api/hello](http://localhost:3000/api/hello)
  - for curl, open terminal in project root and run `curl http://localhost:3000/api/hello`
- - for status just replace `hello` wit `status`
+ - for status just replace `hello` with `status`
